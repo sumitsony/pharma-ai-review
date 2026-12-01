@@ -1,0 +1,7 @@
+Batch Manufacturing Record (BMR)
+
+Product: Paracetamol 500mg
+Batch: PCM-2024-99
+Date: 15/10/2024
+Checked by: John Doe
+Signature: J.D.
